@@ -37,10 +37,18 @@ display: flex;
 .bg-light{
     background-color: rgba(255, 144, 14, 0.1);
 }
+main{
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+main>section{
+    margin-top: 130px;
+}
 
 /* header styles */
 
-/* navbar styles */
+/* navbar related styles */
 .navbar{
     justify-content: space-between;
     align-items: center;
@@ -81,9 +89,39 @@ display: flex;
 .banner-image{
     width: 100%;
 }
+
+/* features related styles */
+.teams{
+    align-items: center;
+}
+
+.team-img-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 24px;
+}
+.our-features{
+    margin-left: 73px;
+    max-width: 537px;
+}
+.features-title{
+    font-size: 45px;
+    font-weight: bold;
+}
+#Quick-list{
+    font-weight: 500;
+}
+#of-Our{
+    color:#131313;
+}
+#Features{
+    color: #FF900E;
+}
+
 /* responsive media quary */
 @media screen and (max-width: 576px) {
     .navbar, .nav-links{
         flex-direction: column;
     }
 }
+
